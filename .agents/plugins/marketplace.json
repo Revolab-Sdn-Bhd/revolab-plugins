@@ -1,0 +1,20 @@
+{
+  "name": "revolab",
+  "interface": {
+    "displayName": "Revolab"
+  },
+  "plugins": [
+    {
+      "name": "revolab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/revolab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

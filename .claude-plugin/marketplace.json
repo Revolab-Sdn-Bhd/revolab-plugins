@@ -1,0 +1,18 @@
+{
+  "name": "revolab",
+  "owner": {
+    "name": "Revolab",
+    "url": "https://revolab.ai"
+  },
+  "description": "Revolab voice AI for coding agents: speech, transcription, voices, voice agents and call review through the hosted Revolab MCP server.",
+  "plugins": [
+    {
+      "name": "revolab",
+      "source": "./plugins/revolab",
+      "description": "Make speech, transcribe audio, manage voices, build and test voice agents, and review their calls with your Revolab account.",
+      "category": "audio",
+      "homepage": "https://revolab.ai/mcp",
+      "license": "MIT"
+    }
+  ]
+}

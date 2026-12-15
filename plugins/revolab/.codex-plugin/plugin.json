@@ -1,0 +1,47 @@
+{
+  "name": "revolab",
+  "version": "0.1.0",
+  "description": "Revolab voice AI: make speech, transcribe audio, manage voices, build and test voice agents, and review their calls, through the hosted Revolab MCP server. Sign in with your Revolab account; usage is billed to the project you pick.",
+  "author": {
+    "name": "Revolab",
+    "url": "https://revolab.ai"
+  },
+  "homepage": "https://revolab.ai/mcp",
+  "repository": "https://github.com/Revolab-Sdn-Bhd/revolab-plugins",
+  "license": "MIT",
+  "keywords": [
+    "revolab",
+    "text-to-speech",
+    "speech-to-text",
+    "voice",
+    "voice-agents",
+    "malay",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Revolab",
+    "shortDescription": "Speech, voices, voice agents",
+    "longDescription": "Make speech and transcribe audio, manage voices, build and test voice agents, and review their calls, from Codex. You sign in with your Revolab account and pick one project and the permissions the connection gets; usage is billed to that project like an API key. Cloning a voice and placing an outbound call wait for a project member to approve them in the Revolab console.",
+    "developerName": "Revolab",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Generate speech",
+      "Transcribe audio",
+      "Manage voices",
+      "Build voice agents",
+      "Review calls"
+    ],
+    "websiteURL": "https://revolab.ai/mcp",
+    "privacyPolicyURL": "https://www.revolab.ai/privacy",
+    "termsOfServiceURL": "https://www.revolab.ai/terms",
+    "defaultPrompt": [
+      "Read this paragraph aloud in Malay with a Revolab voice.",
+      "Transcribe call.wav with Revolab.",
+      "Build a Revolab voice agent that books clinic appointments."
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

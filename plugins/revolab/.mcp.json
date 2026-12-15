@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "revolab": {
+      "type": "http",
+      "url": "https://mcp.revolab.ai/mcp"
+    }
+  }
+}

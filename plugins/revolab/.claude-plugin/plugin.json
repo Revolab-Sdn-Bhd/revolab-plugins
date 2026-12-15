@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "revolab",
+  "displayName": "Revolab",
+  "version": "0.1.0",
+  "description": "Revolab voice AI: make speech, transcribe audio, manage voices, build and test voice agents, and review their calls, through the hosted Revolab MCP server. Sign in with your Revolab account; usage is billed to the project you pick.",
+  "author": {
+    "name": "Revolab",
+    "url": "https://revolab.ai"
+  },
+  "homepage": "https://revolab.ai/mcp",
+  "repository": "https://github.com/Revolab-Sdn-Bhd/revolab-plugins",
+  "license": "MIT",
+  "keywords": [
+    "revolab",
+    "text-to-speech",
+    "speech-to-text",
+    "voice",
+    "voice-agents",
+    "malay",
+    "mcp"
+  ]
+}
